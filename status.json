@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-07 16:50",
-  "channels": 2453,
+  "generated": "2026-12-20 14:35",
+  "channels": 2179,
   "refreshed_from": "Vietnam (authoritative)",
   "raw_url": "https://raw.githubusercontent.com/ganjarapunit/IPTV/main/playlists/latest.m3u",
   "note": "Only publisher-owned free-to-air streams. No subscription or pirated feeds.",
-  "last_verification": "2026-12-07T17:18:01.8870619+05:30",
-  "tested": 3239,
-  "dropped_last_run": 81,
-  "added_last_run": 308,
+  "last_verification": "2026-12-20T14:58:40.2557466+07:00",
+  "tested": 3280,
+  "dropped_last_run": 372,
+  "added_last_run": 98,
   "status_breakdown": {
-    "geo-blocked": 217,
-    "timeout": 69,
-    "fail": 122,
-    "dead": 68,
-    "segments-unreachable": 58,
-    "segments-blocked": 81,
-    "not-playlist": 17,
-    "ok": 2607
+    "dead": 84,
+    "segments-unreachable": 64,
+    "segments-blocked": 92,
+    "timeout": 57,
+    "fail": 126,
+    "ok": 2245,
+    "geo-blocked": 597,
+    "not-playlist": 15
   }
 }
